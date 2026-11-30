@@ -1,8 +1,56 @@
 {
   "site": "yes24",
-  "flag_id": "18903",
-  "last_crawled_at": "2026-11-27T08:01:45.479699",
+  "flag_id": "18907",
+  "last_crawled_at": "2026-11-30T07:51:33.237422",
   "items": [
+    {
+      "id": "18907",
+      "title": "2026 뮤지컬 <미드나잇 : 액터뮤지션> - THE FINAL 3차 티켓오픈 안내",
+      "place": "",
+      "open_time": "2026.12.04(금) 14:00",
+      "open_type": "티켓오픈",
+      "badges": [],
+      "thumbnail": "",
+      "source_url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx?id=18907",
+      "site": "yes24",
+      "crawled_at": "2026-11-30T07:51:33.236100"
+    },
+    {
+      "id": "18906",
+      "title": "단독판매[대구] 2026-27 장민호 전국투어 콘서트 ‘호시절：호(好)캉스’ 티켓 오픈 안내",
+      "place": "",
+      "open_time": "2026.12.03(목) 20:00",
+      "open_type": "티켓오픈",
+      "badges": [],
+      "thumbnail": "",
+      "source_url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx?id=18906",
+      "site": "yes24",
+      "crawled_at": "2026-11-30T07:51:33.236100"
+    },
+    {
+      "id": "18905",
+      "title": "[안양] 조항조 전국투어 콘서트：생각 티켓 오픈 안내",
+      "place": "",
+      "open_time": "2026.12.03(목) 11:00",
+      "open_type": "티켓오픈",
+      "badges": [],
+      "thumbnail": "",
+      "source_url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx?id=18905",
+      "site": "yes24",
+      "crawled_at": "2026-11-30T07:51:33.236100"
+    },
+    {
+      "id": "18904",
+      "title": "THE GREATEST: 전율 소향 X 김기태 - 안양 티켓 오픈 안내",
+      "place": "",
+      "open_time": "2026.12.03(목) 11:00",
+      "open_type": "티켓오픈",
+      "badges": [],
+      "thumbnail": "",
+      "source_url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx?id=18904",
+      "site": "yes24",
+      "crawled_at": "2026-11-30T07:51:33.236100"
+    },
     {
       "id": "18903",
       "title": "단독판매[부산] 안성훈 & 진해성 콘서트 〈투맨쇼〉 티켓 오픈 안내",
