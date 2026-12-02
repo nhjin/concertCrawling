@@ -1,8 +1,20 @@
 {
   "site": "yes24",
-  "flag_id": "18920",
-  "last_crawled_at": "2026-12-02T06:41:54.835768",
+  "flag_id": "18921",
+  "last_crawled_at": "2026-12-02T21:19:24.562962",
   "items": [
+    {
+      "id": "18921",
+      "title": "단독판매2026 서초 송년음악회 뮤지컬 갈라 [크리스마스 in 서초] 티켓 오픈 안내",
+      "place": "",
+      "open_time": "2026.12.07(월) 10:00",
+      "open_type": "티켓오픈",
+      "badges": [],
+      "thumbnail": "",
+      "source_url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx?id=18921",
+      "site": "yes24",
+      "crawled_at": "2026-12-02T21:19:24.561656"
+    },
     {
       "id": "18920",
       "title": "단독판매김용빈 전국투어 콘서트 ‘동행’ in 대전 티켓 오픈 안내",
