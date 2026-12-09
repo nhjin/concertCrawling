@@ -1,8 +1,44 @@
 {
   "site": "yes24",
-  "flag_id": "18965",
-  "last_crawled_at": "2026-12-08T10:45:05.931424",
+  "flag_id": "18968",
+  "last_crawled_at": "2026-12-09T10:59:54.257441",
   "items": [
+    {
+      "id": "18968",
+      "title": "2027 김장훈 전국투어 콘서트 : 원맨쇼 ＇김장훈, 다시 날다＇ - 안산 티켓 오픈 안내",
+      "place": "",
+      "open_time": "2026.12.11(금) 20:00",
+      "open_type": "티켓오픈",
+      "badges": [],
+      "thumbnail": "",
+      "source_url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx?id=18968",
+      "site": "yes24",
+      "crawled_at": "2026-12-09T10:59:54.256269"
+    },
+    {
+      "id": "18967",
+      "title": "2027 변진섭 전국투어 콘서트 : 변천사 시즌2.7 : 시간여행 - 안산 티켓 오픈 안내",
+      "place": "",
+      "open_time": "2026.12.11(금) 20:00",
+      "open_type": "티켓오픈",
+      "badges": [],
+      "thumbnail": "",
+      "source_url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx?id=18967",
+      "site": "yes24",
+      "crawled_at": "2026-12-09T10:59:54.256269"
+    },
+    {
+      "id": "18966",
+      "title": "김용빈 전국투어 콘서트 ‘동행’ in 전주 티켓 오픈 안내",
+      "place": "",
+      "open_time": "2026.12.15(화) 20:00",
+      "open_type": "티켓오픈",
+      "badges": [],
+      "thumbnail": "",
+      "source_url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx?id=18966",
+      "site": "yes24",
+      "crawled_at": "2026-12-09T10:59:54.256269"
+    },
     {
       "id": "18965",
       "title": "2027년 만원대의 행복 참여형 뮤지컬 [슈퍼윙스] - 고양 티켓오픈안내",
