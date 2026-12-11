@@ -1,8 +1,68 @@
 {
   "site": "yes24",
-  "flag_id": "18981",
-  "last_crawled_at": "2026-12-11T02:26:24.348531",
+  "flag_id": "18986",
+  "last_crawled_at": "2026-12-11T14:49:22.967604",
   "items": [
+    {
+      "id": "18986",
+      "title": "연극 〈두 번째 아이〉 3차 티켓오픈 안내",
+      "place": "",
+      "open_time": "2026.12.18(금) 14:00",
+      "open_type": "티켓오픈",
+      "badges": [],
+      "thumbnail": "",
+      "source_url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx?id=18986",
+      "site": "yes24",
+      "crawled_at": "2026-12-11T14:49:22.966961"
+    },
+    {
+      "id": "18985",
+      "title": "뮤지컬 타키포오 ［몬스터 전쟁의 서막 ; 더 좀비］- 김해 티켓오픈 안내",
+      "place": "",
+      "open_time": "2026.12.17(목) 10:00",
+      "open_type": "티켓오픈",
+      "badges": [],
+      "thumbnail": "",
+      "source_url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx?id=18985",
+      "site": "yes24",
+      "crawled_at": "2026-12-11T14:49:22.966961"
+    },
+    {
+      "id": "18984",
+      "title": "[성남] 안성훈 & 진해성 콘서트 〈투맨쇼〉 티켓 오픈 안내",
+      "place": "",
+      "open_time": "2026.12.16(수) 14:00",
+      "open_type": "티켓오픈",
+      "badges": [],
+      "thumbnail": "",
+      "source_url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx?id=18984",
+      "site": "yes24",
+      "crawled_at": "2026-12-11T14:49:22.966961"
+    },
+    {
+      "id": "18983",
+      "title": "식스 더 뮤지컬(SIX THE MUSICAL) 3차 티켓오픈 안내",
+      "place": "",
+      "open_time": "2026.12.17(목) 14:00",
+      "open_type": "티켓오픈",
+      "badges": [],
+      "thumbnail": "",
+      "source_url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx?id=18983",
+      "site": "yes24",
+      "crawled_at": "2026-12-11T14:49:22.966961"
+    },
+    {
+      "id": "18982",
+      "title": "단독판매2027 LEE CHAEYEON 1ST CONCERT 〈LEVITATE〉 티켓 오픈 안내",
+      "place": "",
+      "open_time": "2026.12.18(금) 20:00",
+      "open_type": "티켓오픈",
+      "badges": [],
+      "thumbnail": "",
+      "source_url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx?id=18982",
+      "site": "yes24",
+      "crawled_at": "2026-12-11T14:49:22.966961"
+    },
     {
       "id": "18981",
       "title": "2027 손태진 전국투어 콘서트 ‘Bon Voyage’ - 고양 티켓 오픈 안내",
