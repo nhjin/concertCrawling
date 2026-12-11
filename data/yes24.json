@@ -1,8 +1,32 @@
 {
   "site": "yes24",
-  "flag_id": "18979",
-  "last_crawled_at": "2026-12-10T14:13:53.457078",
+  "flag_id": "18981",
+  "last_crawled_at": "2026-12-11T02:26:24.348531",
   "items": [
+    {
+      "id": "18981",
+      "title": "2027 손태진 전국투어 콘서트 ‘Bon Voyage’ - 고양 티켓 오픈 안내",
+      "place": "",
+      "open_time": "2026.12.17(목) 19:00",
+      "open_type": "티켓오픈",
+      "badges": [],
+      "thumbnail": "",
+      "source_url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx?id=18981",
+      "site": "yes24",
+      "crawled_at": "2026-12-11T02:26:24.347243"
+    },
+    {
+      "id": "18980",
+      "title": "2025-26 김창옥 토크콘서트 시즌5  - 광주 티켓 오픈 안내",
+      "place": "",
+      "open_time": "2026.12.15(화) 10:00",
+      "open_type": "티켓오픈",
+      "badges": [],
+      "thumbnail": "",
+      "source_url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx?id=18980",
+      "site": "yes24",
+      "crawled_at": "2026-12-11T02:26:24.347243"
+    },
     {
       "id": "18979",
       "title": "이반 피셔 & 부다페스트 페스티벌 오케스트라 티켓오픈 안내",
