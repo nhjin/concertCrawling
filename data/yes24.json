@@ -1,8 +1,56 @@
 {
   "site": "yes24",
-  "flag_id": "18986",
-  "last_crawled_at": "2026-12-11T14:49:22.967604",
+  "flag_id": "18990",
+  "last_crawled_at": "2026-12-14T13:47:20.430029",
   "items": [
+    {
+      "id": "18990",
+      "title": "뮤지컬 [인간실격 : 사양 편] 2차 티켓오픈 안내",
+      "place": "",
+      "open_time": "2026.12.18(금) 14:00",
+      "open_type": "티켓오픈",
+      "badges": [],
+      "thumbnail": "",
+      "source_url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx?id=18990",
+      "site": "yes24",
+      "crawled_at": "2026-12-14T13:47:20.428852"
+    },
+    {
+      "id": "18989",
+      "title": "THE GREATEST: 전율 소향 X 김기태 - 울산 티켓 오픈 안내",
+      "place": "",
+      "open_time": "2026.12.16(수) 11:00",
+      "open_type": "티켓오픈",
+      "badges": [],
+      "thumbnail": "",
+      "source_url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx?id=18989",
+      "site": "yes24",
+      "crawled_at": "2026-12-14T13:47:20.428852"
+    },
+    {
+      "id": "18988",
+      "title": "뮤지컬 <겨울왕국> 한국 초연-마지막 티켓오픈 안내",
+      "place": "",
+      "open_time": "2026.12.23(수) 14:00",
+      "open_type": "티켓오픈",
+      "badges": [],
+      "thumbnail": "",
+      "source_url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx?id=18988",
+      "site": "yes24",
+      "crawled_at": "2026-12-14T13:47:20.428852"
+    },
+    {
+      "id": "18987",
+      "title": "[평택] 2027 주현미 전국투어 콘서트 [내 인생의 노래] 티켓 오픈 안내",
+      "place": "",
+      "open_time": "2026.12.15(화) 10:00",
+      "open_type": "티켓오픈",
+      "badges": [],
+      "thumbnail": "",
+      "source_url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx?id=18987",
+      "site": "yes24",
+      "crawled_at": "2026-12-14T13:47:20.428852"
+    },
     {
       "id": "18986",
       "title": "연극 〈두 번째 아이〉 3차 티켓오픈 안내",
