@@ -1,8 +1,32 @@
 {
   "site": "yes24",
-  "flag_id": "18990",
-  "last_crawled_at": "2026-12-14T13:47:20.430029",
+  "flag_id": "18992",
+  "last_crawled_at": "2026-12-15T06:21:59.819717",
   "items": [
+    {
+      "id": "18992",
+      "title": "뮤지컬 [아가사 AGATHA] 3차 티켓오픈 안내",
+      "place": "",
+      "open_time": "2026.12.18(금) 11:00",
+      "open_type": "티켓오픈",
+      "badges": [],
+      "thumbnail": "",
+      "source_url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx?id=18992",
+      "site": "yes24",
+      "crawled_at": "2026-12-15T06:21:59.818393"
+    },
+    {
+      "id": "18991",
+      "title": "뮤지컬 <오페라의 유령> 40주년 스페셜 시즌-마지막 티켓오픈 안내",
+      "place": "",
+      "open_time": "2026.12.24(목) 14:00",
+      "open_type": "티켓오픈",
+      "badges": [],
+      "thumbnail": "",
+      "source_url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx?id=18991",
+      "site": "yes24",
+      "crawled_at": "2026-12-15T06:21:59.818393"
+    },
     {
       "id": "18990",
       "title": "뮤지컬 [인간실격 : 사양 편] 2차 티켓오픈 안내",
