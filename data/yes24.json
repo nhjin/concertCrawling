@@ -1,8 +1,20 @@
 {
   "site": "yes24",
-  "flag_id": "18992",
-  "last_crawled_at": "2026-12-15T06:21:59.819717",
+  "flag_id": "18993",
+  "last_crawled_at": "2026-12-15T19:22:24.161281",
   "items": [
+    {
+      "id": "18993",
+      "title": "단독판매뮤지컬 [앨런튜링] 혜공 전관 - 그래이공 DAY 티켓오픈 안내",
+      "place": "",
+      "open_time": "2026.12.18(금) 15:00",
+      "open_type": "티켓오픈",
+      "badges": [],
+      "thumbnail": "",
+      "source_url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx?id=18993",
+      "site": "yes24",
+      "crawled_at": "2026-12-15T19:22:24.159795"
+    },
     {
       "id": "18992",
       "title": "뮤지컬 [아가사 AGATHA] 3차 티켓오픈 안내",
