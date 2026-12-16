@@ -1,8 +1,68 @@
 {
   "site": "yes24",
-  "flag_id": "18997",
-  "last_crawled_at": "2026-12-16T04:12:22.842125",
+  "flag_id": "19002",
+  "last_crawled_at": "2026-12-16T11:39:47.062468",
   "items": [
+    {
+      "id": "19002",
+      "title": "단독판매2027 우리들의 발라드2 전국투어 콘서트 - 대전 티켓 오픈 안내",
+      "place": "",
+      "open_time": "2026.12.18(금) 15:00",
+      "open_type": "티켓오픈",
+      "badges": [],
+      "thumbnail": "",
+      "source_url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx?id=19002",
+      "site": "yes24",
+      "crawled_at": "2026-12-16T11:39:47.060957"
+    },
+    {
+      "id": "19001",
+      "title": "뮤지컬 <두 도시 이야기> - 부산 티켓오픈 안내",
+      "place": "",
+      "open_time": "2026.12.18(금) 17:00",
+      "open_type": "티켓오픈",
+      "badges": [],
+      "thumbnail": "",
+      "source_url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx?id=19001",
+      "site": "yes24",
+      "crawled_at": "2026-12-16T11:39:47.060957"
+    },
+    {
+      "id": "19000",
+      "title": "뮤지컬 <두 도시 이야기> - 대전 티켓오픈 안내",
+      "place": "",
+      "open_time": "2026.12.18(금) 16:00",
+      "open_type": "티켓오픈",
+      "badges": [],
+      "thumbnail": "",
+      "source_url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx?id=19000",
+      "site": "yes24",
+      "crawled_at": "2026-12-16T11:39:47.060957"
+    },
+    {
+      "id": "18999",
+      "title": "뮤지컬 <두 도시 이야기> - 대구 티켓오픈 안내",
+      "place": "",
+      "open_time": "2026.12.18(금) 15:00",
+      "open_type": "티켓오픈",
+      "badges": [],
+      "thumbnail": "",
+      "source_url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx?id=18999",
+      "site": "yes24",
+      "crawled_at": "2026-12-16T11:39:47.060957"
+    },
+    {
+      "id": "18998",
+      "title": "단독판매김용빈 전국투어 콘서트 ‘동행’ in 부산 티켓 오픈 안내",
+      "place": "",
+      "open_time": "2026.12.22(화) 20:00",
+      "open_type": "티켓오픈",
+      "badges": [],
+      "thumbnail": "",
+      "source_url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx?id=18998",
+      "site": "yes24",
+      "crawled_at": "2026-12-16T11:39:47.060957"
+    },
     {
       "id": "18997",
       "title": "[슈퍼 얼리버드] 피카소, 폴 스미스의 시선 선오픈 안내",
