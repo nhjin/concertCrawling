@@ -1,8 +1,56 @@
 {
   "site": "yes24",
-  "flag_id": "19002",
-  "last_crawled_at": "2026-12-16T11:39:47.062468",
+  "flag_id": "19006",
+  "last_crawled_at": "2026-12-17T05:36:24.695728",
   "items": [
+    {
+      "id": "19006",
+      "title": "단독판매AoiEir LIVE TOUR 2026-2027 “UNBOUND” IN SEOUL 티켓 오픈 안내",
+      "place": "",
+      "open_time": "2026.12.21(월) 13:00",
+      "open_type": "티켓오픈",
+      "badges": [],
+      "thumbnail": "",
+      "source_url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx?id=19006",
+      "site": "yes24",
+      "crawled_at": "2026-12-17T05:36:24.694413"
+    },
+    {
+      "id": "19005",
+      "title": "2027 김정민 전국투어 : 정민이형 콘서트 - 대전 티켓 오픈 안내",
+      "place": "",
+      "open_time": "2026.12.22(화) 11:00",
+      "open_type": "티켓오픈",
+      "badges": [],
+      "thumbnail": "",
+      "source_url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx?id=19005",
+      "site": "yes24",
+      "crawled_at": "2026-12-17T05:36:24.694413"
+    },
+    {
+      "id": "19004",
+      "title": "2027 김종서 크리스마스 콘서트 - 대전 티켓 오픈 안내",
+      "place": "",
+      "open_time": "2026.12.22(화) 11:00",
+      "open_type": "티켓오픈",
+      "badges": [],
+      "thumbnail": "",
+      "source_url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx?id=19004",
+      "site": "yes24",
+      "crawled_at": "2026-12-17T05:36:24.694413"
+    },
+    {
+      "id": "19003",
+      "title": "뮤지컬 [샤이닝] 3차 티켓오픈 안내",
+      "place": "",
+      "open_time": "2026.12.24(목) 11:00",
+      "open_type": "티켓오픈",
+      "badges": [],
+      "thumbnail": "",
+      "source_url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx?id=19003",
+      "site": "yes24",
+      "crawled_at": "2026-12-17T05:36:24.694413"
+    },
     {
       "id": "19002",
       "title": "단독판매2027 우리들의 발라드2 전국투어 콘서트 - 대전 티켓 오픈 안내",
