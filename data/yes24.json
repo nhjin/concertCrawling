@@ -1,8 +1,20 @@
 {
   "site": "yes24",
-  "flag_id": "19011",
-  "last_crawled_at": "2026-12-18T15:40:28.180671",
+  "flag_id": "19012",
+  "last_crawled_at": "2026-12-19T14:55:14.019243",
   "items": [
+    {
+      "id": "19012",
+      "title": "단독판매2027 MIYEON FAN-CON [this is MY scene] 티켓 오픈 안내",
+      "place": "",
+      "open_time": "2027.01.06(수) 20:00",
+      "open_type": "티켓오픈",
+      "badges": [],
+      "thumbnail": "",
+      "source_url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx?id=19012",
+      "site": "yes24",
+      "crawled_at": "2026-12-19T14:55:14.017944"
+    },
     {
       "id": "19011",
       "title": "LODIENTA IN JAPAN : Rising 〈YOUNITE〉  ~CONNECTING FLIGHT~ 티켓 오픈 안내",
