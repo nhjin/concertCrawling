@@ -1,8 +1,56 @@
 {
   "site": "yes24",
-  "flag_id": "19012",
-  "last_crawled_at": "2026-12-19T14:55:14.019243",
+  "flag_id": "19016",
+  "last_crawled_at": "2026-12-21T05:12:39.649924",
   "items": [
+    {
+      "id": "19016",
+      "title": "뮤지컬 <해밀턴> 내한공연-서울 2차 티켓오픈 안내",
+      "place": "",
+      "open_time": "2026.12.30(수) 14:00",
+      "open_type": "티켓오픈",
+      "badges": [],
+      "thumbnail": "",
+      "source_url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx?id=19016",
+      "site": "yes24",
+      "crawled_at": "2026-12-21T05:12:39.648504"
+    },
+    {
+      "id": "19015",
+      "title": "카피추 뮤직 토크 콘서트 : 천지창조 - 충주 티켓 오픈 안내",
+      "place": "",
+      "open_time": "2026.12.24(목) 11:00",
+      "open_type": "티켓오픈",
+      "badges": [],
+      "thumbnail": "",
+      "source_url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx?id=19015",
+      "site": "yes24",
+      "crawled_at": "2026-12-21T05:12:39.648504"
+    },
+    {
+      "id": "19014",
+      "title": "뮤지컬 [브라더스 까라마조프] 프리뷰 티켓오픈 안내",
+      "place": "",
+      "open_time": "2027.01.06(수) 15:00",
+      "open_type": "티켓오픈",
+      "badges": [],
+      "thumbnail": "",
+      "source_url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx?id=19014",
+      "site": "yes24",
+      "crawled_at": "2026-12-21T05:12:39.648504"
+    },
+    {
+      "id": "19013",
+      "title": "좋은좌석뮤지컬 [나르치스와 골드문트] 2차 티켓오픈 안내",
+      "place": "",
+      "open_time": "2026.12.23(수) 14:00",
+      "open_type": "티켓오픈",
+      "badges": [],
+      "thumbnail": "",
+      "source_url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx?id=19013",
+      "site": "yes24",
+      "crawled_at": "2026-12-21T05:12:39.648504"
+    },
     {
       "id": "19012",
       "title": "단독판매2027 MIYEON FAN-CON [this is MY scene] 티켓 오픈 안내",
