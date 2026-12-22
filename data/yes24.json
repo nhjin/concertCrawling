@@ -1,8 +1,56 @@
 {
   "site": "yes24",
-  "flag_id": "19022",
-  "last_crawled_at": "2026-12-22T06:28:34.828791",
+  "flag_id": "19026",
+  "last_crawled_at": "2026-12-22T16:33:56.679740",
   "items": [
+    {
+      "id": "19026",
+      "title": "단독판매baby selects “Westwood” Live in Seoul pt.2 티켓 오픈 안내",
+      "place": "",
+      "open_time": "2026.12.24(목) 18:00",
+      "open_type": "티켓오픈",
+      "badges": [],
+      "thumbnail": "",
+      "source_url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx?id=19026",
+      "site": "yes24",
+      "crawled_at": "2026-12-22T16:33:56.678621"
+    },
+    {
+      "id": "19025",
+      "title": "[창원] 꽃을 사랑한 화가， 미셸 앙리 (1.8~4.18 기간 내 자유관람) 티켓오픈 안내",
+      "place": "",
+      "open_time": "2027.01.01(금) 10:00",
+      "open_type": "티켓오픈",
+      "badges": [],
+      "thumbnail": "",
+      "source_url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx?id=19025",
+      "site": "yes24",
+      "crawled_at": "2026-12-22T16:33:56.678621"
+    },
+    {
+      "id": "19024",
+      "title": "단독판매산보 단독 콘서트 : 이제 봄이거덩요 티켓 오픈 안내",
+      "place": "",
+      "open_time": "2027.01.18(월) 18:00",
+      "open_type": "티켓오픈",
+      "badges": [],
+      "thumbnail": "",
+      "source_url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx?id=19024",
+      "site": "yes24",
+      "crawled_at": "2026-12-22T16:33:56.678621"
+    },
+    {
+      "id": "19023",
+      "title": "단독판매2027 DKB FAN MEET-UP [BB 새.복.많] 티켓 오픈 안내",
+      "place": "",
+      "open_time": "2026.12.28(월) 18:00",
+      "open_type": "티켓오픈",
+      "badges": [],
+      "thumbnail": "",
+      "source_url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx?id=19023",
+      "site": "yes24",
+      "crawled_at": "2026-12-22T16:33:56.678621"
+    },
     {
       "id": "19022",
       "title": "2027 진성 단독 토크콘서트 \"진성쑈\"- 안성 티켓오픈 안내",
