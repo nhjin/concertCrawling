@@ -1,8 +1,32 @@
 {
   "site": "yes24",
-  "flag_id": "19029",
-  "last_crawled_at": "2026-12-23T05:46:57.121742",
+  "flag_id": "19032",
+  "last_crawled_at": "2026-12-24T05:50:05.047336",
   "items": [
+    {
+      "id": "19032",
+      "title": "연극 〈인트라 무로스〉 마지막 티켓오픈 안내",
+      "place": "",
+      "open_time": "2026.12.31(목) 13:00",
+      "open_type": "티켓오픈",
+      "badges": [],
+      "thumbnail": "",
+      "source_url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx?id=19032",
+      "site": "yes24",
+      "crawled_at": "2026-12-24T05:50:05.045760"
+    },
+    {
+      "id": "19030",
+      "title": "뮤지컬 [얼음나무 숲] 3차 티켓오픈 안내",
+      "place": "",
+      "open_time": "2026.12.29(화) 11:00",
+      "open_type": "티켓오픈",
+      "badges": [],
+      "thumbnail": "",
+      "source_url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx?id=19030",
+      "site": "yes24",
+      "crawled_at": "2026-12-24T05:50:05.045760"
+    },
     {
       "id": "19029",
       "title": "프랑스 뮤지컬 [로미오와 줄리엣] 마지막 티켓오픈 안내",
