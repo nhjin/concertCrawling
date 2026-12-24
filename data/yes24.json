@@ -1,8 +1,20 @@
 {
   "site": "yes24",
-  "flag_id": "19032",
-  "last_crawled_at": "2026-12-24T05:50:05.047336",
+  "flag_id": "19033",
+  "last_crawled_at": "2026-12-24T16:16:19.131733",
   "items": [
+    {
+      "id": "19033",
+      "title": "연극 〈오픈 더 도어〉 4차 티켓오픈 안내",
+      "place": "",
+      "open_time": "2026.12.30(수) 11:00",
+      "open_type": "티켓오픈",
+      "badges": [],
+      "thumbnail": "",
+      "source_url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx?id=19033",
+      "site": "yes24",
+      "crawled_at": "2026-12-24T16:16:19.130181"
+    },
     {
       "id": "19032",
       "title": "연극 〈인트라 무로스〉 마지막 티켓오픈 안내",
