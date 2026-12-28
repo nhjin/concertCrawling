@@ -1,8 +1,20 @@
 {
   "site": "yes24",
-  "flag_id": "19043",
-  "last_crawled_at": "2026-12-28T05:56:13.727185",
+  "flag_id": "19044",
+  "last_crawled_at": "2026-12-28T19:53:57.590791",
   "items": [
+    {
+      "id": "19044",
+      "title": "뮤지컬 [피장파장의 오류] 3차 티켓오픈 안내",
+      "place": "",
+      "open_time": "2026.12.30(수) 13:00",
+      "open_type": "티켓오픈",
+      "badges": [],
+      "thumbnail": "",
+      "source_url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx?id=19044",
+      "site": "yes24",
+      "crawled_at": "2026-12-28T19:53:57.589322"
+    },
     {
       "id": "19043",
       "title": "2027 프랑스 국립 오케스트라 내한 공연 with 베르트랑 샤마유 티켓 오픈 안내",
