@@ -1,8 +1,44 @@
 {
   "site": "yes24",
-  "flag_id": "19044",
-  "last_crawled_at": "2026-12-28T19:53:57.590791",
+  "flag_id": "19047",
+  "last_crawled_at": "2026-12-29T06:54:52.346592",
   "items": [
+    {
+      "id": "19047",
+      "title": "연극 〈두 번째 아이〉 4차 티켓오픈 안내",
+      "place": "",
+      "open_time": "2027.01.05(화) 14:00",
+      "open_type": "티켓오픈",
+      "badges": [],
+      "thumbnail": "",
+      "source_url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx?id=19047",
+      "site": "yes24",
+      "crawled_at": "2026-12-29T06:54:52.345441"
+    },
+    {
+      "id": "19046",
+      "title": "2027 제7회 대한민국 라면박람회 티켓오픈 안내",
+      "place": "",
+      "open_time": "2026.12.30(수) 11:00",
+      "open_type": "티켓오픈",
+      "badges": [],
+      "thumbnail": "",
+      "source_url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx?id=19046",
+      "site": "yes24",
+      "crawled_at": "2026-12-29T06:54:52.345441"
+    },
+    {
+      "id": "19045",
+      "title": "연극 〈밤마다 그 집을 배회하던 어떤 것에 대한 이야기〉 프리뷰 티켓오픈 안내",
+      "place": "",
+      "open_time": "2026.12.31(목) 12:00",
+      "open_type": "티켓오픈",
+      "badges": [],
+      "thumbnail": "",
+      "source_url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx?id=19045",
+      "site": "yes24",
+      "crawled_at": "2026-12-29T06:54:52.345441"
+    },
     {
       "id": "19044",
       "title": "뮤지컬 [피장파장의 오류] 3차 티켓오픈 안내",
