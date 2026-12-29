@@ -1,8 +1,20 @@
 {
   "site": "yes24",
-  "flag_id": "19047",
-  "last_crawled_at": "2026-12-29T06:54:52.346592",
+  "flag_id": "19048",
+  "last_crawled_at": "2026-12-29T17:00:54.969113",
   "items": [
+    {
+      "id": "19048",
+      "title": "Lacuna (라쿠나) 단독 콘서트 ‘dream:anemoia’ 티켓오픈 안내",
+      "place": "",
+      "open_time": "2027.01.05(화) 19:00",
+      "open_type": "티켓오픈",
+      "badges": [],
+      "thumbnail": "",
+      "source_url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx?id=19048",
+      "site": "yes24",
+      "crawled_at": "2026-12-29T17:00:54.967950"
+    },
     {
       "id": "19047",
       "title": "연극 〈두 번째 아이〉 4차 티켓오픈 안내",
