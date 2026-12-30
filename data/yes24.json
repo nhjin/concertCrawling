@@ -1,8 +1,80 @@
 {
   "site": "yes24",
-  "flag_id": "19048",
-  "last_crawled_at": "2026-12-29T17:00:54.969113",
+  "flag_id": "19056",
+  "last_crawled_at": "2026-12-30T05:58:13.701600",
   "items": [
+    {
+      "id": "19056",
+      "title": "뮤지컬 [인간실격 : 사양 편] 3차 티켓오픈 안내",
+      "place": "",
+      "open_time": "2027.01.04(월) 14:00",
+      "open_type": "티켓오픈",
+      "badges": [],
+      "thumbnail": "",
+      "source_url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx?id=19056",
+      "site": "yes24",
+      "crawled_at": "2026-12-30T05:58:13.700488"
+    },
+    {
+      "id": "19054",
+      "title": "단독판매[전남광주통합특별시립교향악단] 체임버 시리즈 Ⅰ ‘Resonance of the Classics’ 티켓 오픈 안..",
+      "place": "",
+      "open_time": "2027.01.05(화) 17:00",
+      "open_type": "티켓오픈",
+      "badges": [],
+      "thumbnail": "",
+      "source_url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx?id=19054",
+      "site": "yes24",
+      "crawled_at": "2026-12-30T05:58:13.700488"
+    },
+    {
+      "id": "19053",
+      "title": "[안산] 2027 강진 단독 토크콘서트 ＂강진쑈＂ 티켓 오픈 안내",
+      "place": "",
+      "open_time": "2027.01.06(수) 13:00",
+      "open_type": "티켓오픈",
+      "badges": [],
+      "thumbnail": "",
+      "source_url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx?id=19053",
+      "site": "yes24",
+      "crawled_at": "2026-12-30T05:58:13.700488"
+    },
+    {
+      "id": "19051",
+      "title": "2027 김경호 전국투어 콘서트 : MONSTER - 부산 티켓 오픈 안내",
+      "place": "",
+      "open_time": "2027.01.04(월) 11:00",
+      "open_type": "티켓오픈",
+      "badges": [],
+      "thumbnail": "",
+      "source_url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx?id=19051",
+      "site": "yes24",
+      "crawled_at": "2026-12-30T05:58:13.700488"
+    },
+    {
+      "id": "19050",
+      "title": "뮤지컬 <풍월주> 3차 티켓오픈 안내",
+      "place": "",
+      "open_time": "2027.01.05(화) 11:00",
+      "open_type": "티켓오픈",
+      "badges": [],
+      "thumbnail": "",
+      "source_url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx?id=19050",
+      "site": "yes24",
+      "crawled_at": "2026-12-30T05:58:13.700488"
+    },
+    {
+      "id": "19049",
+      "title": "단독판매2027 JOHNNY B-day PARTY [Johnny's Celebration Center 3] 티켓오픈안내",
+      "place": "",
+      "open_time": "2027.01.12(화) 20:00",
+      "open_type": "티켓오픈",
+      "badges": [],
+      "thumbnail": "",
+      "source_url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx?id=19049",
+      "site": "yes24",
+      "crawled_at": "2026-12-30T05:58:13.700488"
+    },
     {
       "id": "19048",
       "title": "Lacuna (라쿠나) 단독 콘서트 ‘dream:anemoia’ 티켓오픈 안내",
