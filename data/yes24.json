@@ -1,8 +1,44 @@
 {
   "site": "yes24",
-  "flag_id": "19056",
-  "last_crawled_at": "2026-12-30T05:58:13.701600",
+  "flag_id": "19059",
+  "last_crawled_at": "2026-12-30T20:02:27.021935",
   "items": [
+    {
+      "id": "19059",
+      "title": "THE GREATEST: 전율 소향 X 김기태 - 부산 티켓오픈 안내",
+      "place": "",
+      "open_time": "2027.01.06(수) 11:00",
+      "open_type": "티켓오픈",
+      "badges": [],
+      "thumbnail": "",
+      "source_url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx?id=19059",
+      "site": "yes24",
+      "crawled_at": "2026-12-30T20:02:27.020762"
+    },
+    {
+      "id": "19058",
+      "title": "〈2027 변진섭 전국투어 콘서트 : 변천사 시즌2.7 : 시간여행 - 부산앵콜〉 티켓오픈 안내",
+      "place": "",
+      "open_time": "2027.01.06(수) 11:00",
+      "open_type": "티켓오픈",
+      "badges": [],
+      "thumbnail": "",
+      "source_url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx?id=19058",
+      "site": "yes24",
+      "crawled_at": "2026-12-30T20:02:27.020762"
+    },
+    {
+      "id": "19057",
+      "title": "[울산] 2027 베스트셀러 뮤지컬 [사과가 쿵!] 티켓오픈 안내",
+      "place": "",
+      "open_time": "2026.12.31(목) 10:00",
+      "open_type": "티켓오픈",
+      "badges": [],
+      "thumbnail": "",
+      "source_url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx?id=19057",
+      "site": "yes24",
+      "crawled_at": "2026-12-30T20:02:27.020762"
+    },
     {
       "id": "19056",
       "title": "뮤지컬 [인간실격 : 사양 편] 3차 티켓오픈 안내",
