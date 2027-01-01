@@ -1,8 +1,20 @@
 {
   "site": "yes24",
-  "flag_id": "19063",
-  "last_crawled_at": "2026-12-31T05:58:35.605728",
+  "flag_id": "19064",
+  "last_crawled_at": "2027-01-01T06:27:47.092921",
   "items": [
+    {
+      "id": "19064",
+      "title": "단독판매2027 까치산 단독공연 〈까치까치 설날은:喜鵲新年〉 - 티켓오픈 안내",
+      "place": "",
+      "open_time": "2027.01.05(화) 19:00",
+      "open_type": "티켓오픈",
+      "badges": [],
+      "thumbnail": "",
+      "source_url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx?id=19064",
+      "site": "yes24",
+      "crawled_at": "2027-01-01T06:27:47.091367"
+    },
     {
       "id": "19063",
       "title": "[울산] 2027 베스트셀러 뮤지컬 [커다란방귀] 티켓오픈 안내",
